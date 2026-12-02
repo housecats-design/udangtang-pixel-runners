@@ -1,9 +1,10 @@
 {
-  "version": "1.1.16",
-  "source_commit": "85ea6b91d209708049ed7502168dc7e2d832aa61",
-  "canonical_url": "https://udangtang-pixel-runners.housecats850262.chatgpt.site",
-  "archive_sha256": "c00e64f84ecd0cdff8aec5927b9a6e2a11f8107ff3a55164529c0f482bc9858c",
-  "archive_bytes": 9973913,
+  "version": "1.1.17",
+  "source_commit": "bde2a581013b552c45af406e7dfec81c234d7ba3",
+  "canonical_url": "https://housecats-design.github.io/udangtang-pixel-runners/",
+  "room_api_origin": "https://udangtang-pixel-runners.housecats850262.chatgpt.site",
+  "archive_sha256": "e5c691b27096f5c10c097628f3b0a2423b4abb72276798780868351155577248",
+  "archive_bytes": 9975361,
   "omitted_source_only_media": [
     "motion-sources/higgsfield/01-core.png",
     "motion-sources/higgsfield/02-events.png",
@@ -11,5 +12,5 @@
     "motion-sources/higgsfield/04-forms.png",
     "motion-sources/higgsfield/sports/swimming/result.mp4"
   ],
-  "note": "All runtime assets are included. GitHub Pages workflow is kept separately and continues redirecting to the latest online game."
+  "note": "GitHub Pages serves the actual portal frontend without redirecting to Sites. Online room API stays on the existing Sites Worker/D1. All runtime assets are included."
 }

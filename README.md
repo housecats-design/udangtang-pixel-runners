@@ -1,11 +1,13 @@
-# 우당탕 게임룸
+# 우당탕 포탈
 
-현재 버전: **1.1.16**
+현재 버전: **1.1.17**
 
-[최신 게임 실행](https://udangtang-pixel-runners.housecats850262.chatgpt.site) · [기존 GitHub Pages 주소](https://housecats-design.github.io/udangtang-pixel-runners/)
+[메인화면](https://housecats-design.github.io/udangtang-pixel-runners/) · [우당탕 달리기](https://housecats-design.github.io/udangtang-pixel-runners/?game=race) · [우당탕 올림픽](https://housecats-design.github.io/udangtang-pixel-runners/?game=sports)
 
-기존 GitHub Pages 주소는 최신 온라인 게임으로 이동합니다. 온라인 방 API는 Sites의 Worker와 D1에서 운영합니다.
+GitHub Pages에서 포탈과 두 게임을 직접 실행합니다. 다른 도메인으로 자동 이동하지 않습니다. 상단 이름은 우당탕 포탈, 첫 탭은 메인화면으로 변경했습니다. 정규 주소·공유 메타데이터·사이트맵·참가 QR과 초대 링크도 GitHub 주소를 사용합니다.
 
-`udangtang-game-source.zip`에 최신 코드·실행 이미지·사운드·테스트·서버 코드를 보관합니다. 압축 해제 후 `npm ci`, `npm test`, `npm run dev`로 실행합니다. 원본 대형 제작 이미지와 영상은 Sites 소스에 보관하고, 모든 게임 실행 아틀라스와 제작 메타데이터를 포함했습니다. 소스 커밋과 아카이브 해시는 `SOURCE_VERSION.json`에서 확인할 수 있습니다.
+온라인 방 API와 방 데이터는 기존 Sites Worker/D1을 유지합니다. 따라서 방장 PC와 휴대폰 참가자는 GitHub 화면에서 기존 서버에 연결해 플레이합니다.
 
-1.1.16에서는 사용자가 선택한 PixelLab ① 민트 기본형의 둥근 SD 양궁 캐릭터를 적용했습니다. 실제 생성된 17프레임에서 장전·조준 유지·발사·팔 반동·자세 복귀 구간을 경기 입력에 맞춰 재생합니다. B를 장전 전에 놓으면 발사하지 않고, 화살은 새 활 위치에서 출발합니다. 개인 화면과 8인 공동 경기장에 참가자별 색상을 반영했습니다. 기존 고정 과녁·점수·각도·쿨다운 판정을 유지하며, 추가 생성 없이 완료된 결과를 사용했습니다. 168개 테스트와 온라인 빌드를 통과했습니다.
+`udangtang-game-source.zip`에는 최신 코드·게임 이미지·사운드·테스트·서버 코드를 보관합니다. 압축 해제 후 `npm ci`, `npm test`, `npm run dev`로 실행합니다. 모든 런타임 파일과 제작 메타데이터를 포함하고 대형 원본 제작 이미지·영상 5개는 Sites 소스에 보관합니다. 소스 커밋과 아카이브 해시는 `SOURCE_VERSION.json`에서 확인할 수 있습니다.
+
+검증: 170개 테스트, TypeScript 검사, Vite 정적 빌드, 온라인 Worker 빌드 통과. GitHub Pages 저장소 하위 경로와 초대 링크를 확인했습니다.
