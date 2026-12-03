@@ -1,10 +1,10 @@
 {
-  "version": "1.1.17",
-  "source_commit": "bde2a581013b552c45af406e7dfec81c234d7ba3",
+  "version": "1.1.18",
+  "source_commit": "cb13b2f2369b646dba0b457f719db5d8aa40b3bc",
   "canonical_url": "https://housecats-design.github.io/udangtang-pixel-runners/",
   "room_api_origin": "https://udangtang-pixel-runners.housecats850262.chatgpt.site",
-  "archive_sha256": "e5c691b27096f5c10c097628f3b0a2423b4abb72276798780868351155577248",
-  "archive_bytes": 9975361,
+  "archive_sha256": "8d7c6d35332e91ce61bfd173122a603f2e6cceb9ac5f1e3bad154f5fb7d39989",
+  "archive_bytes": 9978173,
   "omitted_source_only_media": [
     "motion-sources/higgsfield/01-core.png",
     "motion-sources/higgsfield/02-events.png",
